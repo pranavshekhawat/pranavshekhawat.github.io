@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="How Astyler for Android handles age checks, family photos, wardrobe backups and services for adults.">
+  <meta name="description" content="How Astyler for Android handles age checks, wardrobe photos, automatic profile sync and optional file backups.">
   <title>Astyler privacy policy · GPCO.</title>
   <style>
     *{box-sizing:border-box}
@@ -29,11 +29,11 @@
   <h1>Privacy policy</h1>
   <main>
     <p><small>Astyler for Android · GPCO. · Updated 14 December 2026</small></p>
-    <p><strong>Your wardrobe lives on your phone.</strong> You can save and arrange outfits without an Astyler account. GPCO. does not upload your wardrobe to its servers, use your photos to target ads or make your looks public.</p>
+    <p><strong>Your guest wardrobe stays on this device unless you choose to copy, export or back it up.</strong> Adults can also sign in. A verified profile automatically syncs its wardrobe, including original photos, with Google’s Firebase. GPCO. does not make your looks public or use your photos to target ads.</p>
 
     <h2>Children, teens and families</h2>
     <p>When you first open Astyler, you can enter your date of birth or choose <strong>Prefer not to say</strong>. Your phone uses your answer to choose which features to show. Astyler remembers only the mode, adult or younger, on this device. It does not save your exact age or birth date or send your answer to GPCO.</p>
-    <p><strong>For anyone under 18, including children under 13, or when age is unknown,</strong> Astyler offers the private wardrobe, photo tools, Studio, collections and manual backup and restore. In this mode Astyler does not show ads, track users for advertising, market subscriptions, start Google Play billing, fetch shop links or offer Android sharing to other apps.</p>
+    <p><strong>For anyone under 18, including children under 13, or when age is unknown,</strong> Astyler offers the private wardrobe, photo tools, Studio, collections and manual file backup and restore. In this mode Astyler does not offer accounts, profile sync or automatic file backups, show ads, track users for advertising, market subscriptions, start Google Play billing, fetch shop links or offer Android sharing to other apps.</p>
     <p><strong>For children</strong> — Ask a parent or guardian to help you choose photos and save backups. Try taking a picture of your clothes laid out on a plain surface. Keep faces, school names, addresses and other private details out of the picture.</p>
     <p><strong>For parents and guardians</strong> — Help children set up Astyler and choose private storage. Review the camera and gallery’s backup settings. Astyler cannot tell who is holding a shared phone. Anyone who opens it can see the saved outfits and use the features of the saved mode.</p>
 
@@ -45,8 +45,25 @@
 
     <h2>Saving, sharing and backing up</h2>
     <p>Saving an image outside Astyler creates a separate copy. Only adults can use Astyler’s Share action to send a copy to another app or recipient. Your camera, gallery, storage provider and other apps may keep or sync copies under their own settings.</p>
-    <p>Astyler has no automatic cloud backup service. In either mode, you can save a backup to a location you choose. <strong>The .astyler file is unencrypted.</strong> Anyone with the file can read your wardrobe, including any stored original photos. A cutout may hide details that are still visible in the original.</p>
-    <p>Choose a private folder. Selecting a cloud or shared folder may send the file to that provider or make it accessible to other people. Astyler reads the file you select when you restore a backup. Only restore files you trust.</p>
+    <p><strong>Manual exports are unencrypted.</strong> In either mode, you can save a .astyler backup in a private location you choose. Anyone with the file can read your wardrobe, including original photos that may show details hidden by cutouts. A cloud or shared folder may give the provider or other people access. Restore only files you trust.</p>
+
+    <h2>Optional profiles for adults</h2>
+    <p>In <strong>Menu → Profile</strong>, adults can sign in with Google or create an account with an email address and password. Google’s Firebase Authentication handles sign-in, verification, recovery and linked sign-in methods. It processes your email address, account ID, sign-in method, verification status, sign-in times and any display name. Google sign-in may also supply a Google account identifier and profile picture URL. Firebase handles your Astyler password if you choose email sign-in. Astyler never asks for your Google password.</p>
+    <p>Your phone keeps your sign-in session and account ID to reopen your profile. The wardrobe you use when signed out stays separate from each profile’s local wardrobe. Signing out keeps the local data for when you return. Protect access to your phone, especially if you share it.</p>
+
+    <h2>Automatic sync for verified adult profiles</h2>
+    <p><strong>Once your account is verified, Astyler automatically uploads your profile wardrobe to Firebase.</strong> This includes all saved looks and pieces, original photos that may show details hidden by cutouts, thumbnails, names, tags, collections, categories, colours, favourites, layouts, wear dates and plans. Items you save before verification can upload once you verify. Only add images you have permission to store online.</p>
+    <p>Guest items stay separate unless you choose <strong>Copy guest wardrobe</strong> in an empty profile. The original guest wardrobe remains on your phone. Anything you copy or restore into a verified profile also syncs.</p>
+    <p>When you sign in on a new device, Astyler restores the synced wardrobe automatically. Changes, including deletions, sync while the app is open and connected. Astyler Test and the Google Play edition use the same profile and cloud wardrobe. An edit in one can change the other. Check <strong>Menu → Profile</strong> before changing phones or clearing storage. If you see a conflict, keep both devices and save private file backups before resolving it.</p>
+    <p>Astyler stores the synced wardrobe, account ID and version details in Google’s Firebase Realtime Database in Singapore. The app restricts reading and saving to the verified account. Firebase encrypts transfers and stored data. <strong>The passphrase for your backup files does not protect the synced wardrobe.</strong> Authorised service administrators may have access to its contents.</p>
+    <p>We keep your synced items until you remove them and the change syncs, or you delete your account. Signing out stops profile sync on this device and leaves the cloud wardrobe in place. Use the guest wardrobe to keep future edits off your Astyler account.</p>
+    <p>Firebase Authentication processes account information in the United States. Firebase services receive network and app details, including IP addresses, software versions and device platform, to operate the services, prevent abuse and diagnose usage. Authentication keeps logged IP addresses for a few weeks. The database service generally keeps IP and software details for a few days.</p>
+
+    <h2>Optional automatic file backups for adults</h2>
+    <p>Adults can set up free encrypted file backups of up to 256 MiB through the Android file picker. Sign in with your chosen storage provider if you want a cloud copy. Astyler does not receive your storage provider’s password. Android gives Astyler ongoing access to the two backup files you create. The provider can see details such as file names, sizes and update times. Its own storage, sharing and retention rules apply.</p>
+    <p>Astyler encrypts the wardrobe, including any stored original photos, on your phone before writing a backup. It keeps a key derived from your passphrase and a random value called a salt locally to update the files. GPCO. does not receive the key or passphrase. <strong>Keep your passphrase safe. GPCO. cannot reset it or recover a locked backup.</strong></p>
+    <p>While the app is open, it alternates between the files after changes to preserve the previous copy. It checks that the provider can read back the written file. Only your provider can confirm upload to the cloud. These files are independent recovery copies. Profile sync does not update them on other phones. To restore on a new phone, open the file with the same storage account and enter your passphrase in an empty wardrobe.</p>
+    <p>Disconnect automatic file backup to stop file updates and forget the saved key and file permissions. This leaves profile sync unchanged. The files remain with your provider. Delete both copies and any old versions separately if you no longer need them.</p>
 
     <h2>Website imports for adults</h2>
     <p>The following online features are limited to adult mode for people aged 18 or over.</p>
@@ -54,26 +71,38 @@
     <p>Use only public links. Avoid account, order or checkout pages and links containing personal information. The importer does not send your wardrobe or browser sign-in cookies to the shop. Astyler keeps the link and previews temporarily for the import and saves the pictures you select when you save the entry.</p>
 
     <h2>Ads and privacy choices for adults</h2>
-    <p>Adults using the free version may see a Google AdMob banner in Collections. On each adult launch, Astyler uses Google’s User Messaging Platform to check which privacy choices apply. This service processes connection and device information and remembers your choices. When required, a consent form appears before the first ad request. Ad personalisation depends on your choices, location and applicable settings. When available, you can revisit Ad privacy options in the app menu. Astyler omits the Android advertising ID permission. On Android 13 and later this blocks access to that ID. Earlier Android versions may still provide it to the advertising software.</p>
+    <p>In the Google Play edition, adults using the free version may see a Google AdMob banner in Collections. On each adult launch of that edition, Astyler uses Google’s User Messaging Platform to check which privacy choices apply. This service processes connection and device information and remembers your choices. When required, a consent form appears before the first ad request. Ad personalisation depends on your choices, location and applicable settings. When available, you can revisit Ad privacy options in the app menu. Astyler omits the Android advertising ID permission. On Android 13 and later this blocks access to that ID. Earlier Android versions may still provide it to the advertising software.</p>
     <p>Google’s advertising software collects and shares information for showing and measuring ads, analytics and fraud prevention. This can include your IP address, which can indicate an approximate location, the app set ID, other available device or signed-in account identifiers, interactions such as app launches and ad taps, and diagnostics such as crash reports and performance data. Google and its advertising partners may process this information. Google’s ads software encrypts these transmissions in transit.</p>
     <p>When Astyler recognises an active Premium subscription, it removes the banner. Earlier ad activity remains subject to the providers’ retention policies.</p>
 
     <h2>Premium and Google Play for adults</h2>
+    <p>Free adult profiles can hold 200 personal pieces and looks in total. Premium removes Astyler’s item count limit. Storage and service limits still apply. If Premium ends, Astyler keeps existing entries. The free limit applies to new additions.</p>
     <p>Preview Premium opens a separate sample wardrobe. Edits and photos added to that preview stay in memory and disappear when you exit the preview or restart Astyler. Copies you export separately remain where you saved them.</p>
-    <p>Google Play handles optional monthly subscription payments, renewals, cancellations and refunds using your Play account. Google Play and Astyler exchange product and purchase information to display local prices and confirm access. The app checks signed purchase records, including the purchase token and status, and acknowledges completed purchases with Google Play. GPCO. does not receive your full payment card details.</p>
+    <p>Google Play handles optional monthly or annual subscription payments, renewals, cancellations and refunds using your Play account. Google Play and Astyler exchange product and purchase information to display local prices and confirm access. The app checks signed purchase records, including the purchase token and status, and acknowledges completed purchases with Google Play. GPCO. does not receive your full payment card details.</p>
     <p>Astyler stores the time of the last successful Premium check on your device. If Play is unavailable, this can keep Premium working for up to 48 hours. A successful check that finds no active subscription clears this record. Google retains transaction records under its own policies. Manage or cancel in Google Play under <strong>Payments and subscriptions</strong>. Uninstalling Astyler does not cancel a subscription.</p>
 
     <h2>Keeping and deleting data</h2>
-    <p>Your saved wardrobe stays on this device until you delete items, clear the app’s storage or uninstall it. Temporary files used for photos and sharing can remain in the app’s cache until Astyler or Android clears them. Saved outfit images can still show a piece after you remove it. Delete those images too if you want to remove all copies.</p>
-    <p>To erase local app data, open Android Settings, choose Apps, select Astyler and clear its storage. You can also uninstall the app. Delete exported files, backups and copies in other apps or cloud folders separately. GPCO. cannot recover a deleted wardrobe. Google and other providers manage records held in their own services.</p>
+    <p>Deleting an item from a verified profile also removes it from your other devices when they sync. Keep a separate file backup if you need an earlier version. Temporary files used for photos and sharing can remain in the app’s cache until Astyler or Android clears them. Saved outfit images can still show a piece after you remove it. Delete those images too if you want to remove all copies.</p>
+    <p>To erase all local app data, open Android Settings, choose Apps, select Astyler and clear its storage. You can also uninstall the app. This leaves your Astyler account and its synced wardrobe in place. Any changes that have yet to sync may be lost. Delete exported files, backups and copies in other apps or cloud folders separately.</p>
+
+    <h2>Delete your Astyler account</h2>
+    <p>Open <strong>Menu → Profile → Delete account</strong> and confirm. You may need to sign out and back in first. This removes your Astyler profile, its synced wardrobe across both editions and that profile’s local wardrobe in this installation. The guest wardrobe, data on other installations, exported files and backups with your own storage provider remain. Deleting an Astyler account leaves your Google account intact. Cancel any subscription separately in Google Play.</p>
+    <p>Without the app, email <strong>team.gpco@gmail.com</strong> from your account address and ask GPCO. to delete your Astyler account and synced wardrobe. We may need to confirm ownership. Email requests cannot erase files on your phone. Firebase Authentication retains account data until deletion starts and can take up to 180 days to remove it from its systems and backups. Google and other providers manage records in their own services.</p>
+
+    <h2>Android testing</h2>
+    <p>Astyler Test (com.gpco.astyler.friends) is free to try and offers no purchases or live ads. Sign-in and automatic sync use the real Astyler service. Installing it does not enrol you in a Google Play test.</p>
+    <p>For Google Play tests, GPCO. uses testers’ Google Play email addresses to manage access in Play Console until the test ends or a tester withdraws. Email <strong>team.gpco@gmail.com</strong> to withdraw. Never send a password, passphrase, photo or backup.</p>
 
     <h2>Contact and requests</h2>
     <p>GPCO. publishes Astyler for Android. Adults, including parents and guardians, can email <strong>team.gpco@gmail.com</strong> with privacy questions or requests to review or delete information they sent us. Children should ask a parent or guardian to contact us for them.</p>
-    <p>We use your email address and message to handle your request and keep correspondence as needed to respond, resolve issues and meet legal obligations. Please leave out children’s identifying details, photos, backups and payment information.</p>
+    <p>We use your email address and message to handle your request and keep correspondence as needed to respond, resolve issues and meet legal obligations. Please leave out children’s identifying details, photos, backups, passphrases and payment information.</p>
     <p>If our practices change, we will update this policy and its date.</p>
   </main>
   <footer>
+    <a href="https://pranavshekhawat.github.io/astyler/delete/">Request account deletion</a>
     <a href="mailto:team.gpco@gmail.com">Contact GPCO.</a>
+    <a href="https://firebase.google.com/support/privacy">Firebase privacy, processing locations and retention</a>
+    <a href="https://firebase.google.com/docs/database/locations">Firebase database locations</a>
     <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
     <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from partner apps</a>
     <a href="https://policies.google.com/technologies/retention">Google’s data retention practices</a>
