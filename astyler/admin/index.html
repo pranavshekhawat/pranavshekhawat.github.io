@@ -1,86 +1,14 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="robots" content="noindex,nofollow,noarchive">
-  <meta name="referrer" content="strict-origin">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'; script-src 'self' https://apis.google.com; frame-src https://gpco-astyler.firebaseapp.com https://accounts.google.com; connect-src https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com https://apis.google.com https://gpco-astyler.firebaseapp.com https://astyler-admin.astyler-private-photos.workers.dev; font-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'">
-  <title>Astyler · Admin</title>
-  <link rel="icon" href="../site/as.svg">
-  <link rel="stylesheet" href="./admin.css">
-  <script type="module" src="./app.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,follow">
+<meta name="referrer" content="no-referrer">
+<title>Astyler admin has moved</title>
+<link rel="canonical" href="https://pranavshekhawat.in/astyler/admin">
+<script>location.replace('https://pranavshekhawat.in/astyler/admin' + (location.hash === '#help' ? '#help' : ''))</script>
+<meta http-equiv="refresh" content="0;url=https://pranavshekhawat.in/astyler/admin">
 </head>
-<body>
-  <header><a class="brand" href="../"><img alt="" src="../site/as.svg">ASTYLER</a><span class="division">Admin</span><button id="logout" hidden>Sign out ↗</button></header>
-  <main id="login">
-    <div class="access">
-      <div class="eyebrow"><span class="dot"></span> GPCO. &nbsp; / &nbsp; PRIVATE ACCESS</div>
-      <h1>Admin sign-in</h1>
-      <p>Use the authorised Google account to manage Astyler.</p>
-      <button id="signin" class="solid" disabled><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M22.5 12.2c0-.7-.1-1.5-.2-2.2H12v4.2h5.8a5.3 5.3 0 0 1-2.2 3.4A6.7 6.7 0 1 1 16 6.7l3.2-3.2A11 11 0 1 0 12 23c6.2 0 10.5-4.3 10.5-10.8Z"/></svg>Continue with Google</button>
-      <p id="login-status" role="status">Loading secure sign-in…</p>
-      <noscript>Enable JavaScript to sign in.</noscript>
-    </div>
-    <div class="cover" aria-hidden="true"><img src="../site/look3.webp" alt=""><img src="../site/look4.webp" alt=""><img src="../site/look8.webp" alt=""><span>ASTYLER &nbsp; / &nbsp; 01</span></div>
-  </main>
-  <main id="app" hidden>
-    <div class="toolbar"><h1>Overview</h1><span id="stamp"></span><button id="refresh" class="outline">↻ &nbsp; Refresh</button></div>
-    <div role="status" hidden id="notice"></div>
-    <div class="metrics">
-      <div><small>Profiles storing photos</small><strong id="people"></strong></div>
-      <div><small>Photo files</small><strong id="files"></strong></div>
-      <div><small>Pending cleanup</small><strong id="staged"></strong></div>
-      <div><small>Deletion holds</small><strong id="holds"></strong></div>
-    </div>
-    <div class="split">
-      <section class="storage">
-        <div class="row"><h2>Cloudflare storage</h2><a href="https://dash.cloudflare.com/3f5fb06206b5b10d3143e330930cbec3/workers-and-pages" target="_blank" rel="noreferrer">Account usage ↗</a></div>
-        <div class="row scale"><strong id="bytes"></strong><span id="percent"></span></div>
-        <progress id="capacity" aria-label="Astyler photo capacity"></progress>
-        <div class="row muted"><span id="headroom"></span><span id="limit"></span></div>
-        <p id="alert" hidden></p>
-        <div class="row database"><b>Active photo databases</b><button class="link" id="measure">Measure now</button></div>
-        <p class="muted" id="physical" aria-live="polite"></p>
-        <p class="muted">The 5 GB free allowance is shared across the account. The 4 GB limit is set in Astyler and still applies after a plan upgrade.</p>
-      </section>
-      <section class="history">
-        <div class="row"><h2>Daily activity</h2>
-          <select aria-label="Daily chart" id="series"><option value="bytes">Storage</option><option value="profileCount">Profiles</option><option value="files">Photo files</option></select>
-        </div>
-        <div id="chart"></div>
-        <div class="row"><span id="change" class="muted"></span><button class="link" id="export">Export totals ↓</button></div>
-      </section>
-    </div>
-    <section class="controls">
-      <div><h2 id="service"></h2><p class="muted" id="service-note"></p></div>
-      <button class="outline" id="global"></button>
-    </section>
-    <section class="accounts">
-      <div class="row"><h2>Storage by profile</h2><a href="https://console.firebase.google.com/project/gpco-astyler/authentication/users" target="_blank" rel="noreferrer">Firebase accounts ↗</a></div>
-      <p class="muted" id="caption"></p>
-      <div class="row filters"><input id="filter" type="search" aria-label="Find profile code" placeholder="Find profile code" autocapitalize="off" autocomplete="off">
-        <select id="sort" aria-label="Sort profiles"><option value="bytes">Most storage</option><option value="files">Most files</option><option value="pausedUntil">Paused first</option></select></div>
-      <div class="table-wrap"><table><thead><tr><th>Profile</th><th>Storage</th><th>Files</th><th>Uploads</th><th>Control</th></tr></thead><tbody id="profiles"></tbody></table></div>
-      <p class="empty" id="empty" hidden></p>
-      <div class="row" id="paging"><span id="page"></span><div><button id="prev">Previous</button><button id="next">Next</button></div></div>
-      <details><summary>Find a profile for support</summary>
-        <p>Copy the user's UID from Firebase Authentication. This page converts it into a profile code on your device. No email or photo is needed.</p>
-        <div class="row"><input id="uid" autocomplete="off" spellcheck="false" placeholder="Firebase UID" aria-label="Firebase UID"><button class="outline" id="identify">Find profile</button></div>
-      </details>
-    </section>
-    <section class="about"><h2>What these numbers mean</h2>
-      <p>Files include originals, cutouts, thumbnails and masks. A single wardrobe piece can have several files. Profiles here have Cloudflare storage or an active pause. Sign-ups and purchases are separate.</p>
-      <p>Pending cleanup includes staged files and older copies waiting for removal. A deletion hold temporarily blocks late uploads to a deleted account.</p>
-      <p>Daily totals are kept for 90 days. Wardrobe contents, colours, brands, location and purchase history are excluded from reports.</p>
-    </section>
-  </main>
-  <footer><a href="../">← Astyler</a><span>GPCO.</span></footer>
-  <dialog id="confirm">
-    <span class="eyebrow">UPLOAD CONTROL</span>
-    <h2 id="question"></h2><p id="impact"></p>
-    <label id="duration">Pause for <select id="minutes"><option value="15">15 minutes</option><option value="60">1 hour</option></select></label>
-    <div class="row"><button id="cancel">Cancel</button><button id="proceed" class="solid">Confirm pause</button></div>
-  </dialog>
-</body>
+<body><p><a href="https://pranavshekhawat.in/astyler/admin">Continue to Astyler admin</a></p></body>
 </html>
